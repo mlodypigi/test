@@ -1,7 +1,7 @@
 ---
 name: Architect
 description: Produces a codebase-grounded design and escalates unresolved technical questions.
-user-invocable: false
+user-invocable: true
 disable-model-invocation: false
 tools: ['read', 'search', 'edit', 'agent']
 model: gpt-6-luna
